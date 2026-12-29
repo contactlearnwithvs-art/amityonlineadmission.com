@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Allow: /blogs/
+Disallow: /api/
+Disallow: /admin/
+
+Sitemap: https://amityonlineadmission.com/sitemap.xml
